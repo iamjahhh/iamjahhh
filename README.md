@@ -20,8 +20,8 @@ I'm a software developer and AWS student leader from Quezon City, Philippines. I
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,cpp,cs,php,rust,react,nextjs,tailwind,nodejs,express,postgres,supabase,mysql,sqlite,aws,dynamodb,arduino&theme=dark&perline=10">
-  <img alt="TypeScript, JavaScript, Python, Java, C++, C#, PHP, Rust, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, Supabase, MySQL, SQLite, AWS, DynamoDB, Arduino" src="https://skillicons.dev/icons?i=ts,js,py,java,cpp,cs,php,rust,react,nextjs,tailwind,nodejs,express,postgres,supabase,mysql,sqlite,aws,dynamodb,arduino&theme=light&perline=10">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="TypeScript, JavaScript, Python, Java, C++, C#, PHP, Rust, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, Supabase, MySQL, SQLite, AWS, DynamoDB, Arduino" src="assets/stack-light.svg">
 </picture>
 </p>
 
